@@ -13,4 +13,4 @@
 
 - Som en användare vill jag få aktuella nyheter om organisationer/företag så att jag kan få reda på vad de gör och vad de använder pengar till tex.
 
-- Som en donator vill jag ha en säkert sätt för att betala min pengar.
+- Som en donator vill jag ha ett säkert betalningssystem för att genomföra mina donationer.
