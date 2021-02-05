@@ -9,6 +9,8 @@
 
 3. Som en användare vill jag få förslag på organisationer/företag att donera till, som jag själv är intresserad av så att det känns meningsfullt att donera.
 
+## Kommande Sprints
+
 - Jag som ekonom vill att pengarna som skickas ska kunna spåras, så att pengarna kommer till rätt projekt.
 
 - Som en användare vill jag få aktuella nyheter om organisationer/företag så att jag kan få reda på vad de gör och vad de använder pengar till tex.
