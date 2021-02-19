@@ -1,6 +1,6 @@
 # Donify - Product Backlog Items
 
-## Tre PBI's för Sprint 1
+## Sprint 1 PBI's
 
 1. Jag kunden vill ge pengar till en organisation/startup på ett smidigt sätt för
   att bidra till en bättre värld.
@@ -9,12 +9,14 @@
 
 3. Som en användare vill jag få förslag på organisationer/företag att donera till, som jag själv är intresserad av så att det känns meningsfullt att donera.
 
-## Kommande Sprints
+4. Som en användare vill jag få aktuella nyheter om organisationer/företag så att jag kan få reda på vad de gör och vad de använder pengar till tex.
 
-- Jag som ekonom vill att pengarna som skickas ska kunna spåras, så att pengarna kommer till rätt projekt.
+## Sprint 2 PBI's
 
-- Som en användare vill jag få aktuella nyheter om organisationer/företag så att jag kan få reda på vad de gör och vad de använder pengar till tex.
+1. Jag som donator vill att jag får en bekräftelse på att min betalning har gått igenom, så att jag vet att pengarna har gått till rätt person.
 
-- Som en donator vill jag ha ett säkert betalningssystem för att genomföra mina donationer.
+2. Jag egenföretagaren vill kunna lägga upp mina projekt på sidan för att få sponsorer.
 
-- Jag egenföretagaren vill kunna lägga upp mina projekt på sidan för att få sponsorer.
+3. Jag som kund vill ha en snygg och användarvänlig webbplats, så att ja lätt kan navigera på sidan på både mobil och dator.
+
+4. Jag som användare vill kunna söka på webbplatsen, så att jag lättare kan hitta på min sidan. 
