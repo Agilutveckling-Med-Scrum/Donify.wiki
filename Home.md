@@ -20,3 +20,11 @@
 3. Jag som användare vill ha en snygg och användarvänlig webbplats, så att jag lätt kan navigera på sidan på både mobil och dator.
 
 4. Jag som användare vill kunna söka på webbplatsen, så att jag lättare kan hitta på sidan. 
+
+## Vilkor för "Done"
+
+1. Eslint Prettier
+2. Code Review
+3. Responsiv
+4. Inga fel i konsolen
+5. Stavningscheck 
