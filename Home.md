@@ -13,10 +13,10 @@
 
 ## Sprint 2 PBI's
 
-1. Jag som donator vill att jag får en bekräftelse på att min betalning har gått igenom, så att jag vet att pengarna har gått till rätt person.
+1. Jag som donator vill få en bekräftelse på att min betalning har gått igenom, så att jag vet att pengarna har gått till rätt person.
 
 2. Jag egenföretagaren vill kunna lägga upp mina projekt på sidan för att få sponsorer.
 
-3. Jag som kund vill ha en snygg och användarvänlig webbplats, så att ja lätt kan navigera på sidan på både mobil och dator.
+3. Jag som användare vill ha en snygg och användarvänlig webbplats, så att jag lätt kan navigera på sidan på både mobil och dator.
 
-4. Jag som användare vill kunna söka på webbplatsen, så att jag lättare kan hitta på min sidan. 
+4. Jag som användare vill kunna söka på webbplatsen, så att jag lättare kan hitta på sidan. 
